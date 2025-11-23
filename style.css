@@ -1,0 +1,40 @@
+/*Center the header content*/
+header {
+    text-align: center;
+}
+
+/*Background and font color*/
+body {
+    background-color: azure;
+    color:black;
+}
+
+.About-Me {
+    text-align: center;
+    border: 5px;
+    margin-top: 10px;
+}
+
+.Projects {
+    text-align: left;
+    border: 5px;
+    margin-top: 10px;
+    display: grid;
+}
+
+.projects h2 {
+    text-align: left;
+}
+
+.projects img {
+    width: 50%;
+}
+
+/* set grid size for the container 
+.Project-container {
+    display: grid;
+    grid-template-columns: 25% 25% 25% 25%;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
+    grid-gap: 5px;
+    padding: 20px;
+}
